@@ -1,0 +1,26 @@
+.main-content {
+  flex: 1;
+  padding: 0 16px;
+  max-width: 680px;
+  min-width: 400px;
+  position: absolute;
+  top: 50%;
+  left: 30%;
+}
+
+.stories-container {
+  display: flex;
+  overflow-x: auto;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  padding: 10px 0;
+  margin-bottom: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+  padding-left: 16px;
+}
+
+.stories-container::-webkit-scrollbar {
+  display: none;
+}

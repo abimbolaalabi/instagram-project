@@ -1,0 +1,39 @@
+.sidebar-left {
+  position: sticky;
+  top: 70px; /* Assuming the header is 70px tall */
+  flex: 0.25;
+  padding: 16px;
+  overflow-y: auto;
+  height: calc(100vh - 70px);
+  min-width: 250px;   
+}
+
+.sidebar-left hr {
+  margin: 16px 0;
+  border: 0;
+  border-top: 1px solid #ddd;
+}
+
+.sidebar-see-more {
+  display: flex;
+  align-items: center;
+  padding: 12px 8px;
+  cursor: pointer;
+  border-radius: 8px;
+  color: #65676b;
+}
+
+.sidebar-see-more:hover {
+  background-color: #e4e6eb;
+}
+
+.sidebar-see-more .see-more-icon {
+  font-size: 24px;
+  margin-right: 12px;
+}
+
+.sidebar-left h4 {
+  color: #65676b;
+  font-weight: 600;
+  margin: 16px 0 8px 12px;
+}

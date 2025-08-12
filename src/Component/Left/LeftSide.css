@@ -1,0 +1,33 @@
+.LeftSide {
+  position: fixed;
+  z-index: 99999;
+}
+.logoPart {
+  width: 150px;
+  height: 40px;
+  margin-left: 25px;
+}
+
+.logoImg {
+  width: 100%;
+}
+.navLinkPart {
+  display: flex;
+  flex-direction: column;
+  margin-top: 45px;
+}
+.navLink {
+  display: flex;
+  width: 10px;
+  height: 30px;
+  align-items: center;
+  padding: 10px;
+  cursor: pointer;
+  margin-bottom: 10px;
+  &:hover {
+    background-color: #ededed;
+  }
+}
+.navName {
+  font-weight: 400;
+}

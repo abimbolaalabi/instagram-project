@@ -1,0 +1,11 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  font-family: "Ysabeau Infant";
+}
+h1,h2,h3,p{
+  font-family: "Ysabeau Infant";
+}

@@ -1,0 +1,79 @@
+.post {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  padding: 16px;
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.post-author-image {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 12px;
+}
+
+.post-author-info {
+  flex: 1;
+}
+
+.post-author-name {
+  font-weight: 600;
+  margin: 0;
+  font-size: 14px;
+}
+
+.post-timestamp {
+  font-size: 0.85em;
+  color: #65676b;
+  margin: 0;
+}
+
+.post-options .iconify {
+  color: #65676b;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.post-text {
+  margin-bottom: 12px;
+  white-space: pre-line;
+}
+
+.post-image {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.post-actions {
+  display: flex;
+  justify-content: space-around;
+  border-top: 1px solid #e4e6eb;
+  padding-top: 12px;
+  margin-top: 12px;
+}
+
+.action-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 8px;
+  color: #65676b;
+}
+
+.action-button:hover {
+  background-color: #f0f2f5;
+}
+
+.action-button .iconify {
+  font-size: 20px;
+}

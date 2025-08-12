@@ -1,0 +1,185 @@
+.middle_side {
+  height: 100vh;
+  width: 55%;
+  overflow-y: auto;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.middle_side::-webkit-scrollbar {
+  display: none;
+}
+
+.post_container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding-top: 30px;
+}
+
+.post {
+  width: 470px;
+  background-color: #fff;
+  border-radius: 4px;
+  margin-bottom: 30px;
+  display: flex;
+  flex-direction: column;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+    Arial, sans-serif;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  padding: 14px 0;
+}
+
+.profile_container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.profile_ring {
+  width: 42px;
+  height: 42px;
+  background: conic-gradient(from 180deg, #de0046, #f7a34b, #de0046);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile_image {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: white;
+}
+
+.profile_text {
+  font-weight: 600;
+  font-size: 14px;
+  color: #262626;
+}
+
+.verified {
+  width: 14px;
+  height: 14px;
+  margin-left: 4px;
+}
+
+.dot {
+  margin: 0 6px;
+  color: #8e8e8e;
+}
+
+.time {
+  font-size: 12px;
+  color: #8e8e8e;
+}
+
+.Post_image_container {
+  width: 100%;
+}
+
+.post_image_container {
+  position: relative;
+  width: 100%;
+}
+
+.post_image {
+  width: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.friend_icon {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  height: 30px;
+  width: 30px;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.section2 {
+  padding: 8px 16px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.Reaction {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.icons {
+  display: flex;
+  gap: 16px;
+}
+
+.reaction_icon {
+  height: 24px;
+  width: 24px;
+  cursor: pointer;
+}
+
+.save_icon img {
+  height: 24px;
+  width: 24px;
+  cursor: pointer;
+}
+
+.likes_text {
+  font-size: 14px;
+  font-weight: 600;
+  color: #262626;
+}
+
+.caption {
+  font-size: 14px;
+  line-height: 18px;
+}
+
+.caption_username {
+  font-weight: 600;
+  color: #262626;
+  margin-right: 5px;
+}
+
+.s {
+  font-size: 14px;
+  color: #8e8e8e;
+  cursor: pointer;
+}
+
+.more {
+  color: #8e8e8e;
+  font-weight: 500;
+}
+
+.view_comments {
+  font-size: 14px;
+  color: #8e8e8e;
+  cursor: pointer;
+}
+
+.add_comment input {
+  width: 100%;
+  padding: 10px 0;
+  border: none;
+  border-bottom: 1px solid #efefef;
+  font-size: 14px;
+  outline: none;
+  background-color: white;
+}

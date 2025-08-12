@@ -1,0 +1,39 @@
+.contact-item {
+  display: flex;
+  align-items: center;
+  padding: 10px 8px;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.contact-item:hover {
+  background-color: #e4e6eb;
+}
+
+.profile-pic-container {
+  position: relative;
+  margin-right: 12px;
+}
+
+.contact-profile-pic {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.online-dot {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 10px;
+  height: 10px;
+  background-color: #31a24c;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+
+.contact-name {
+  font-weight: 500;
+  color: #050505;
+}

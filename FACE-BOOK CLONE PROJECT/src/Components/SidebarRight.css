@@ -1,0 +1,31 @@
+.sidebar-right {
+  position: sticky;
+  top: 56px;  /* Positions the sidebar below the fixed header */
+  flex-basis: 300px; /* Gives the sidebar its fixed width */
+  flex-shrink: 0;   /* Prevents the sidebar from shrinking */
+  padding: 16px;
+  height: calc(100vh - 56px);
+  overflow-y: auto;
+  right: ;
+}
+
+.contacts-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  padding-left: 12px;
+}
+
+.contacts-header h4 {
+  color: #65676b;
+  font-weight: 600;
+  margin: 0;
+}
+
+.contacts-icons .contacts-header-icon {
+  font-size: 20px;
+  color: #65676b;
+  margin-left: 12px;
+  cursor: pointer;
+}

@@ -1,0 +1,15 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.instagram_page_container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+}
+.left_side {
+  height: 100vh;
+  width: 20%;
+}
